@@ -1,0 +1,6 @@
+node_modules/
+.env
+finance.db
+*.exe
+*.log
+.DS_Store
